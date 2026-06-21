@@ -1,16 +1,83 @@
-# React + Vite
+# Secure User Management System - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern frontend application built with React.js, Vite, Tailwind CSS, and Axios for secure user authentication and user management.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Authentication
 
-## React Compiler
+* User Registration
+* Email OTP Verification
+* Login Authentication
+* Forgot Password
+* Reset Password
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### User Features
 
-## Expanding the ESLint configuration
+* Dashboard
+* Update Profile
+* Change Password
+* Secure Logout
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Admin Features
+
+* Dashboard Statistics
+* View All Users
+* Search Users
+* Active / Inactive User Filters
+* Activate / Deactivate Users
+* Delete Users
+* Pagination Support
+
+## Technology Stack
+
+* React.js
+* Vite
+* Tailwind CSS
+* React Router DOM
+* Axios
+* React Toastify
+
+## Project Structure
+
+src/
+├── api/
+├── services/
+├── pages/
+├── components/
+├── layouts/
+├── routes/
+├── assets/
+└── utils/
+
+## Environment Variables
+
+Create a .env file in the project root.
+
+VITE_API_BASE_URL=http://localhost:8080/api
+
+## Screenshots
+
+The repository includes screenshots demonstrating:
+
+* Registration Flow
+* OTP Verification
+* Login
+* Forgot Password
+* User Dashboard
+* Profile Update
+* Change Password
+* Admin Dashboard
+* User Management
+
+## Author
+
+Sunkara Lakshmi Durga Prasad
+
+Full Stack Java Developer
+
+GitHub:
+https://github.com/sldprasad022
+
+LinkedIn:
+https://www.linkedin.com/in/durgaprasadsunkara/
